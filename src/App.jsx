@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar'
 import Layout from './components/Layout'
 import Login from './pages/Login'
-import ScanBar from './pages/ScanBar'
+import ScanBar from './components/sidebar'
 
 export const ThemeContext = React.createContext();
 
